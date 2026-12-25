@@ -1,7 +1,7 @@
 {
  "liq": false,
  "level": null,
- "hype_spot": 0,
+ "hype_spot": 0.01,
  "pending": 0.0,
  "summary_day": "2026-12-21"
 }
